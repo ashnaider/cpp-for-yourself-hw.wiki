@@ -1,7 +1,7 @@
 ```
 Author: ashnaider
 Branch: hw-3
-Commit: 7a7a5953bbb20b770e5a19ff48c992a9b05445d5
+Commit: 50e68d4f6bc357a51499eb76b06eba182a3daa47
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,7 +13,8 @@ Commit: 7a7a5953bbb20b770e5a19ff48c992a9b05445d5
 | Homework 2 | Fortune teller | Build binary | ✅ |
 |  |  | Fortune telling checks out for you in spring | ❌ |
 | Homework 3 | Guessing game | Build binary | ✅ |
-|  |  | Guess 1 out of 1 numbers | ❌ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ✅ |
 
 # Encountered errors
 
@@ -54,51 +55,6 @@ Please enter the time of year when you were born:
 Please enter an adjective:
 Please enter another adjective:
 You, the clever STL guru that is not afraid of C++ error messages
-
-```
-
-
---------
-
-</details>
-
-
-<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo 1 1 1 | ./guessing_game
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -3,5 +3,4 @@
-
- Please provide the smallest number:
- Please provide the largest number:
- I've generated a number. Try to guess it!
--Please provide the next guess:
--You've done it! You guessed the number 1 in 1 guesses!
-+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
-
-```
-
-**`stdout`**
-```
-Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number:
-Please provide the largest number:
-I've generated a number. Try to guess it!
-Please provide the next guess:
-You've done it! You guessed the number 1 in 1 guesses!
 
 ```
 
