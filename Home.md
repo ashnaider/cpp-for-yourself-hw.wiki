@@ -1,7 +1,7 @@
 ```
 Author: ashnaider
 Branch: add_examples
-Commit: 286b15e34354950f2811198f21b39d6f5149d869
+Commit: e1bf85a312e183586989e1b8bba8e9ca9a9888e7
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -23,46 +23,7 @@ Commit: 286b15e34354950f2811198f21b39d6f5149d869
 |  |  | Run your and validation tests | ✅ |
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
-|  |  | Split string | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Homework 4 | Strings processing binaries | Split string</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo "hello world" | ./build/examples/split_strings
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -1,2 +1,3 @@
-
- Example program that splits strings.
--Please enter a string:Your split string: 'hello' 'world'
-+Please enter a string:
-+Your split string: 'hello' 'world'
-
-```
-
-**`stdout`**
-```
-Example program that splits strings.
-Please enter a string:Your split string: 'hello' 'world'
-
-```
-
-
---------
-
-</details>
-
+|  |  | Split string | ✅ |
+|  |  | Trim string | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
